@@ -5,7 +5,7 @@
 #include <vector>
 
 // Тест для Bubble Sort
-TEST(BubbleSortTest, BubbleSorValid)
+TEST(BubbleSortTest, BubbleSortValid)
 {
     std::vector<int> arr = {5, -3, -8, 0, 2};
     std::vector<int> expected = {-8, -3, 0, 2, 5};
@@ -39,8 +39,8 @@ TEST(QuickSortTest, QuickSortValid)
     EXPECT_EQ(arr, expected);
 }
 
-// Тест для Stsndart Quick Sort
-TEST(StandartQuickSortTest, StandartQuickSortValid)
+// Тест для Standard Quick Sort
+TEST(StandardQuickSortTest, StandardQuickSortValid)
 {
     std::vector<int> arr = {10, -1, 3, 0, -5};
     std::vector<int> expected = {-5, -1, 0, 3, 10};

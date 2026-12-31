@@ -25,7 +25,7 @@ void quickSort(std::vector<int>& arr, size_t low, size_t high);
 
 void quickSort(std::vector<int>& arr);
 
-//stdSort
+// stdSort
 void stdSort(std::vector<int>& arr);
 
 // benchmark

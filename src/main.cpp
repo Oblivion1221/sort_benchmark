@@ -28,7 +28,7 @@ int main()
     SortAlgorithm Bubble_Sort{0.0, "Bubble Sort"};
     SortAlgorithm Selection_Sort{0.0, "Selection Sort"};
     SortAlgorithm Quick_Sort{0.0, "Quick Sort"};
-    SortAlgorithm Standart_Quick_Sort{0.0, "Standart_Quick_Sort"};
+    SortAlgorithm Standard_Quick_Sort{0.0, "Standard_Quick_Sort"};
 
     std::vector<SortAlgorithm> array_of_sorting_time;
 
@@ -53,8 +53,8 @@ int main()
                       array_of_sorting_time);
     std::cout << std::endl;
 
-    std::cout << "Benchmark starting Standart Quick Sort\n";
-    sorting_benchmark(Standart_Quick_Sort, stdSort, original_arr, iterations,
+    std::cout << "Benchmark starting Standard Quick Sort\n";
+    sorting_benchmark(Standard_Quick_Sort, stdSort, original_arr, iterations,
                       array_of_sorting_time);
     std::cout << "\n=================================================\n\n\n";
 
